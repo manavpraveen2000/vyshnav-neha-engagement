@@ -140,9 +140,7 @@ function tr(f){try{return f()}catch(e){return null}}
   var GCAL="https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent("Vyshnav & Neha Engagement")+"&dates=20270207T033000Z/20270207T043000Z&location="+encodeURIComponent(PLACE);
   var map=$("mapBtn"),cal=$("calBtn");
   if(map){
-    if(ios)map.href="https://maps.apple.com/?q="+encodeURIComponent(PLACE);
-    else if(android)map.href="geo:0,0?q="+encodeURIComponent(PLACE);
-    if(ios||android){map.removeAttribute("target")}
+    if(ios){map.href="https://maps.apple/p/tjS1mZwDVAMZUu";map.removeAttribute("target")}
   }
   if(cal){
     if(ios){cal.href="invite.ics";cal.removeAttribute("target")}
