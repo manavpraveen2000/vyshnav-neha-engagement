@@ -98,7 +98,7 @@ h2{font-weight:500;font-size:20px;letter-spacing:.14em;color:var(--leaf);margin:
 <p class="det t">9:00 – 10:00 AM</p>
 <p class="det v">SARA CONVENTION CENTRE</p>
 <p class="det">KANJIRAPUZHA</p>
-<p style="margin-top:14px"><a class="btn" href="https://maps.app.goo.gl/hKe2Qo3EjjMjQL4B7" target="_blank" rel="noopener">📍 View Location</a><a class="btn o" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Vyshnav+%26+Neha+Engagement&amp;dates=20270207T033000Z/20270207T043000Z&amp;location=Sara+Convention+Centre,+Kanjirapuzha" target="_blank" rel="noopener">🗓 Save the Date</a></p>
+<p style="margin-top:14px"><a class="btn" id="mapBtn" href="https://maps.app.goo.gl/hKe2Qo3EjjMjQL4B7" target="_blank" rel="noopener">📍 View Location</a><a class="btn o" id="calBtn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Vyshnav+%26+Neha+Engagement&amp;dates=20270207T033000Z/20270207T043000Z&amp;location=Sara+Convention+Centre,+Kanjirapuzha" target="_blank" rel="noopener">🗓 Save the Date</a></p>
 </div>
 <hr class="rule" style="margin-top:22px">
 
@@ -130,6 +130,28 @@ var WA="919544374427";
 
 function $(i){return document.getElementById(i)}
 function tr(f){try{return f()}catch(e){return null}}
+
+// Open the phone's own Maps / Calendar app where possible
+(function(){
+  var ua=navigator.userAgent||"";
+  var ios=/iPad|iPhone|iPod/.test(ua)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+  var android=/Android/i.test(ua);
+  var PLACE="Sara Convention Centre, Kanjirapuzha";
+  var GCAL="https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent("Vyshnav & Neha Engagement")+"&dates=20270207T033000Z/20270207T043000Z&location="+encodeURIComponent(PLACE);
+  var map=$("mapBtn"),cal=$("calBtn");
+  if(map){
+    if(ios)map.href="https://maps.apple.com/?q="+encodeURIComponent(PLACE);
+    else if(android)map.href="geo:0,0?q="+encodeURIComponent(PLACE);
+    if(ios||android){map.removeAttribute("target")}
+  }
+  if(cal){
+    if(ios){cal.href="invite.ics";cal.removeAttribute("target")}
+    else if(android){
+      cal.href="intent:#Intent;action=android.intent.action.INSERT;type=vnd.android.cursor.dir/event;S.title="+encodeURIComponent("Vyshnav & Neha - Engagement")+";S.eventLocation="+encodeURIComponent(PLACE)+";S.description="+encodeURIComponent("You are warmly invited to the engagement of Vyshnav and Neha.")+";l.beginTime=1801971000000;l.endTime=1801974600000;S.browser_fallback_url="+encodeURIComponent(GCAL)+";end";
+      cal.removeAttribute("target");
+    }
+  }
+})();
 var gid=(tr(function(){return new URLSearchParams(location.search).get("g")})||"").toLowerCase().replace(/[^a-z0-9_-]/g,"").slice(0,40);
 var known="",status=null,count=1;
 

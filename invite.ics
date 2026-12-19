@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vyshnav and Neha//Engagement//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vyshnav-neha-engagement-20270207@manavpraveen2000.github.io
+DTSTAMP:20261219T060000Z
+DTSTART:20270207T033000Z
+DTEND:20270207T043000Z
+SUMMARY:Vyshnav & Neha - Engagement
+LOCATION:Sara Convention Centre\, Kanjirapuzha
+DESCRIPTION:You are warmly invited to the engagement of Vyshnav and Neha.\nhttps://manavpraveen2000.github.io/vyshnav-neha-engagement/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Engagement tomorrow - 9:00 AM
+END:VALARM
+END:VEVENT
+END:VCALENDAR
