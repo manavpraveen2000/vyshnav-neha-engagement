@@ -14,13 +14,19 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f8f4e7">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🪔%3C/text%3E%3C/svg%3E">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Pinyon+Script&family=Noto+Serif+Malayalam:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Noto+Serif+Malayalam:wght@500&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:"Lemon Milk";src:url("fonts/LemonMilk-Light.woff2") format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:"Lemon Milk";src:url("fonts/LemonMilk-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Lemon Milk";src:url("fonts/LemonMilk-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Lemon Milk";src:url("fonts/LemonMilk-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Priestacy";src:url("fonts/Priestacy.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"RIT Thaara";src:url("fonts/RIT-Thaara.woff2") format("woff2");font-display:swap}
 :root{--bg:#f8f4e7;--card:#fffdf5;--ink:#6a6230;--gold:#9c8a3b;--leaf:#4f7d34;--leaf-l:#7b9e67;--leaf-d:#335122;--glow:rgba(156,138,59,.14);--btn:#6a6230;--btnt:#fbf8ec;color-scheme:light}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a1d12;--card:#232716;--ink:#e6dfbd;--gold:#c9b865;--leaf:#86b05a;--leaf-l:#a4c483;--leaf-d:#57723b;--glow:rgba(201,184,101,.14);--btn:#c9b865;--btnt:#1a1d12;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#1a1d12;--card:#232716;--ink:#e6dfbd;--gold:#c9b865;--leaf:#86b05a;--leaf-l:#a4c483;--leaf-d:#57723b;--glow:rgba(201,184,101,.14);--btn:#c9b865;--btnt:#1a1d12;color-scheme:dark}
 *{box-sizing:border-box}
-body{margin:0;background-color:var(--bg);background-image:radial-gradient(ellipse at 50% 0,var(--glow),transparent 60%);color:var(--ink);font-family:"Cormorant Garamond",Georgia,serif;font-size:21px;line-height:1.55;text-align:center;overflow-x:hidden;-webkit-text-size-adjust:100%;padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background-color:var(--bg);background-image:radial-gradient(ellipse at 50% 0,var(--glow),transparent 60%);color:var(--ink);font-family:"Lemon Milk","Helvetica Neue",Arial,sans-serif;font-weight:400;text-transform:uppercase;font-size:16px;line-height:1.6;text-align:center;overflow-x:hidden;-webkit-text-size-adjust:100%;padding-bottom:env(safe-area-inset-bottom,0px)}
 .toran{display:block;width:100%;max-width:520px;margin:0 auto}
 .toran.top{animation:drop 1.6s cubic-bezier(.2,.8,.2,1) both}
 @keyframes drop{from{opacity:0;transform:translateY(-40px)}}
@@ -33,31 +39,31 @@ main{position:relative;max-width:520px;margin:0 auto;padding:6px 26px 20px}
 @keyframes fade{from{opacity:0}}
 .sprig.l{left:-26px;top:200px}.sprig.r{right:-26px;top:220px;transform:scaleX(-1)}
 @media(min-width:600px){.sprig.l{left:-72px}.sprig.r{right:-72px}}
-.ml{font-family:"Noto Serif Malayalam",serif;color:var(--leaf);font-size:19px;margin:0}
-.hi{font-family:"Pinyon Script",cursive;font-size:32px;color:var(--gold);margin:6px 0 0;line-height:1.2}
+.ml{font-family:"RIT Thaara","Noto Serif Malayalam",serif;color:var(--leaf);font-size:24px;line-height:1.5;margin:0}
+.hi{font-weight:500;font-size:14px;letter-spacing:.12em;color:var(--gold);margin:10px 0 0;line-height:1.5}
 .hi:empty{display:none}
-.ini{font-size:70px;line-height:1;margin:6px 0 0;color:var(--gold);font-weight:500}
 .rule{width:150px;height:2px;background:var(--gold);margin:8px auto 14px;border:0}
-.sm{letter-spacing:.14em;font-size:19px;opacity:.9;margin:8px 0}
+.sm{font-weight:300;letter-spacing:.26em;font-size:11.5px;opacity:.95;margin:12px 0}
 .nm{font-size:clamp(34px,10.5vw,46px);letter-spacing:.14em;font-weight:500;line-height:1.15;margin:4px 0}
-.and{font-family:"Pinyon Script",cursive;font-size:34px;color:var(--gold);display:flex;align-items:center;justify-content:center;gap:12px;line-height:1}
+.nm.sc{text-transform:none;font-family:"Priestacy","Pinyon Script",cursive;font-weight:400;letter-spacing:0;font-size:clamp(60px,19vw,88px);line-height:1.1;margin:2px 0;color:var(--ink)}
+.and{font-weight:300;letter-spacing:.3em;font-size:13px;margin:14px 0 4px;color:var(--gold);display:flex;align-items:center;justify-content:center;gap:12px;line-height:1}
 .and:before,.and:after{content:"";width:50px;height:1.5px;background:var(--gold)}
-.det{font-size:23px;letter-spacing:.1em;margin:3px 0}
-.btn{display:inline-block;margin:6px 4px;padding:13px 26px;border-radius:40px;background:var(--btn);color:var(--btnt);text-decoration:none;font-size:20px;letter-spacing:.06em;font-weight:600;font-family:inherit;border:0;cursor:pointer;-webkit-appearance:none;appearance:none}
+.det{font-weight:400;font-size:14px;letter-spacing:.14em;margin:6px 0}.det.d{font-weight:700;font-size:15px;letter-spacing:.12em}.det.t{font-weight:500;font-size:26px;letter-spacing:.06em;margin:10px 0 12px;color:var(--leaf)}.det.v{font-weight:700;font-size:15px;margin-top:6px}.det.p{font-weight:300;font-size:12px;letter-spacing:.3em}
+.btn{display:inline-block;margin:6px 4px;padding:14px 22px;border-radius:40px;background:var(--btn);color:var(--btnt);text-decoration:none;font-size:12px;letter-spacing:.16em;font-weight:700;font-family:inherit;border:0;cursor:pointer;-webkit-appearance:none;appearance:none}
 .btn.o{background:transparent;color:var(--ink);border:1.5px solid var(--gold)}
 .btn[aria-pressed="true"]{box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--leaf)}
 .btn[disabled]{opacity:.6}
-h2{font-family:"Pinyon Script",cursive;font-weight:400;font-size:42px;color:var(--leaf);margin:26px 0 0}
+h2{font-weight:500;font-size:20px;letter-spacing:.14em;color:var(--leaf);margin:30px 0 0}
 .rv{opacity:0;transform:translateY(18px);transition:opacity 1s,transform 1s}.rv.in{opacity:1;transform:none}
 .panel{margin:14px auto 0;max-width:360px;padding:18px 16px 14px;border:1.5px solid var(--gold);border-radius:18px;background:var(--card)}
 .panel[hidden],[hidden]{display:none!important}
-.panel label{display:block;letter-spacing:.14em;font-size:16px;margin:6px 0 6px}
-.panel input[type=text]{width:100%;font:inherit;font-size:19px;padding:11px 14px;border-radius:12px;border:1.5px solid var(--gold);background:var(--bg);color:var(--ink);text-align:center;-webkit-appearance:none;appearance:none}
+.panel label{display:block;letter-spacing:.18em;font-size:11px;font-weight:500;margin:6px 0 6px}
+.panel input[type=text]{width:100%;font:inherit;font-size:14px;text-transform:none;padding:12px 14px;border-radius:12px;border:1.5px solid var(--gold);background:var(--bg);color:var(--ink);text-align:center;-webkit-appearance:none;appearance:none}
 .step{display:flex;align-items:center;justify-content:center;gap:18px;margin-bottom:6px}
 .step button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--gold);background:transparent;color:var(--ink);font-size:26px;line-height:1;font-family:inherit;cursor:pointer;-webkit-appearance:none;appearance:none}
-.step output{min-width:44px;font-size:34px;color:var(--leaf);font-weight:600}
-.err{color:#b3261e;font-size:17px;margin:6px 0 0}
-.prev{font-size:18px;color:var(--leaf);margin:10px 0 0}
+.step output{min-width:44px;font-size:30px;color:var(--leaf);font-weight:500}
+.err{color:#b3261e;font-size:11px;letter-spacing:.1em;margin:6px 0 0}
+.prev{font-size:12px;letter-spacing:.12em;color:var(--leaf);margin:10px 0 0}
 .petal{position:fixed;top:-24px;border-radius:60% 40% 60% 40%;opacity:.45;pointer-events:none;z-index:5;animation:fall linear infinite}
 @keyframes fall{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(34px,55vh) rotate(180deg)}100%{transform:translate(-12px,108vh) rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.rv{opacity:1;transform:none;transition:none}}
@@ -82,20 +88,19 @@ h2{font-family:"Pinyon Script",cursive;font-weight:400;font-size:42px;color:var(
 <svg class="sprig r" viewBox="0 0 60 170" aria-hidden="true"><use href="#sp"/></svg>
 <p class="ml fx" style="--d:.1s">ഏവർക്കും സ്വാഗതം</p>
 <p class="hi fx" id="hi" style="--d:.15s"></p>
-<div class="ini fx" style="--d:.2s">V</div><hr class="rule fx" style="--d:.25s">
 <p class="sm fx" style="--d:.3s">together with their families</p>
-<div class="nm fx" style="--d:.4s">VYSHNAV</div>
+<div class="nm sc fx" style="--d:.4s">Vyshnav</div>
 <div class="and fx" style="--d:.5s">and</div>
-<div class="nm fx" style="--d:.6s">NEHA</div>
-<p class="sm fx" style="--d:.7s">invite you to their engagement ceremony</p>
+<div class="nm sc fx" style="--d:.6s">Neha</div>
+<p class="sm fx" style="--d:.7s;margin-top:26px">invite you to their engagement ceremony</p>
 <div class="rv" style="margin-top:18px">
-<p class="det">SUNDAY, 7TH FEBRUARY 2027</p>
-<p class="det">9:00 – 10:00 AM</p>
-<p class="det">SARA CONVENTION CENTRE</p>
+<p class="det d">SUNDAY, 7TH FEBRUARY 2027</p>
+<p class="det t">9:00 – 10:00 AM</p>
+<p class="det v">SARA CONVENTION CENTRE</p>
 <p class="det">KANJIRAPUZHA</p>
 <p style="margin-top:14px"><a class="btn" href="https://maps.app.goo.gl/hKe2Qo3EjjMjQL4B7" target="_blank" rel="noopener">📍 View Location</a><a class="btn o" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Vyshnav+%26+Neha+Engagement&amp;dates=20270207T033000Z/20270207T043000Z&amp;location=Sara+Convention+Centre,+Kanjirapuzha" target="_blank" rel="noopener">🗓 Save the Date</a></p>
 </div>
-<hr class="rule" style="margin-top:22px"><div class="ini">N</div>
+<hr class="rule" style="margin-top:22px">
 
 <div class="rv" id="rsvp">
 <h2>Will you join us?</h2>
@@ -107,13 +112,13 @@ h2{font-family:"Pinyon Script",cursive;font-weight:400;font-size:42px;color:var(
 <div id="cntRow"><label>HOW MANY WILL COME?</label><div class="step"><button type="button" id="minus" aria-label="One less">−</button><output id="cnt">1</output><button type="button" id="plus" aria-label="One more">+</button></div></div>
 <p class="err" id="err" hidden>Please type your name.</p>
 <button type="submit" class="btn" id="go" style="margin-top:10px">Send reply</button>
-<p class="sm" style="font-size:16px;margin:6px 0 0">Your reply will also open in WhatsApp</p>
+<p class="sm" style="font-size:10px;margin:8px 0 0">Your reply will also open in WhatsApp</p>
 </form>
-<div class="panel" id="done" hidden><p style="margin:0;font-size:24px" id="doneMsg"></p><a class="btn" id="waLink" href="#" style="margin-top:10px">Open WhatsApp</a></div>
+<div class="panel" id="done" hidden><p style="margin:0;font-size:14px;letter-spacing:.1em;line-height:1.7" id="doneMsg"></p><a class="btn" id="waLink" href="#" style="margin-top:10px">Open WhatsApp</a></div>
 </div>
 
 <p class="ml fx" style="margin-top:28px">സ്നേഹപൂർവ്വം ക്ഷണിക്കുന്നു</p>
-<p style="margin:0;letter-spacing:.1em">with love</p><p style="margin:2px 0 0;letter-spacing:.14em;font-size:22px">PRAVEEN, PRIYA AND MANAV</p>
+<p style="margin:8px 0 0;font-weight:300;letter-spacing:.3em;font-size:11px">WITH LOVE</p><p style="margin:6px 0 0;font-weight:700;letter-spacing:.14em;font-size:14px">PRAVEEN, PRIYA AND MANAV</p>
 </main>
 <svg class="toran" viewBox="0 0 400 50" aria-hidden="true" style="margin-top:14px"><rect width="400" height="42" style="fill:url(#ml)"/><line x1="0" y1="1" x2="400" y2="1" style="stroke:var(--gold)" stroke-width="1.5"/></svg>
 
